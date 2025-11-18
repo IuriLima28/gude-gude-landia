@@ -1,0 +1,60 @@
+#cabeçalho {
+    background-color: rgb(233, 173, 183);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body{
+    background-color: rgb(255, 234, 238);
+}
+
+#titulo{
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#gude-poster {
+    height: 100px;
+    margin-right: auto;
+
+}
+
+#mapa{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+#stats{
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    margin-left: 100px;
+    margin-right: 100px;
+    padding: 20px;
+}
+
+#hamster{
+    height: 100px;
+    margin: 20px auto; 
+    display: block; 
+}
+
+button{
+    background-color: white;
+    border-color: white;
+    border-width: 0;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+#praça{
+    display: none;
+}
+
